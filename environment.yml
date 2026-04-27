@@ -1,0 +1,29 @@
+name: nuinsseg-lora-mobilesam
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+
+  # Core ML
+  - pytorch
+  - torchvision
+  - numpy
+  - scipy
+  - scikit-learn
+  - scikit-image
+
+  # Image processing
+  - opencv
+  - matplotlib
+
+  # Utilities
+  - tqdm
+
+  # Pip installs
+  - pip:
+      - albumentations
+      - git+https://github.com/ChaoningZhang/MobileSAM.git
