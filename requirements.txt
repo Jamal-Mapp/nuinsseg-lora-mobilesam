@@ -1,0 +1,13 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+opencv-python
+scikit-image
+albumentations
+matplotlib
+scikit-learn
+scipy
+tqdm
+
+# MobileSAM
+git+https://github.com/ChaoningZhang/MobileSAM.git
