@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Parameter-Efficient Fine-Tuning of MobileSAM using LoRA for Nuclei Instance Segmentation"
+type: software
+authors:
+  - family-names: Mapp
+    given-names: Jamal
+license: MIT
+repository-code: "https://github.com/Jamal-Mapp/nuinsseg-lora-mobilesam"
+abstract: "Project repository on LoRA fine-tuning of MobileSAM for nuclei segmentation on NuInsSeg with 5-fold cross-validation."
